@@ -1,0 +1,62 @@
+{
+  "synced_at": "08-12-2026",
+  "drive_root": "G:\\My Drive\\AVNI\\AVNI_3D_Library",
+  "total_manifest_records": 38531,
+  "unique_indexed_assets": 38531,
+  "total_gb": 219.33,
+  "by_bucket": {
+    "1": 23346,
+    "3": 14544,
+    "2": 641
+  },
+  "by_category": {
+    "general_3d": 31882,
+    "car": 4497,
+    "truck_heavy": 1062,
+    "two_wheeler": 647,
+    "bus": 304,
+    "aircraft": 53,
+    "watercraft": 47,
+    "rail": 26,
+    "bicycle": 13
+  },
+  "by_brand_top25": {
+    "truck": 720,
+    "ford": 352,
+    "bus": 351,
+    "lamborghini": 299,
+    "bmw": 241,
+    "motorcycle": 202,
+    "nissan": 195,
+    "tesla": 194,
+    "toyota": 189,
+    "scooter": 173,
+    "ferrari": 163,
+    "mercedes": 158,
+    "chevrolet": 146,
+    "audi": 134,
+    "porsche": 115,
+    "bugatti": 109,
+    "honda": 102,
+    "volkswagen": 95,
+    "jaguar": 89,
+    "ship": 41,
+    "suzuki": 29,
+    "jet": 28,
+    "train": 27,
+    "hyundai": 22,
+    "rolls": 17
+  },
+  "by_ext": {
+    ".glb": 34359,
+    ".ply": 884,
+    ".obj": 848,
+    ".stl": 807,
+    ".blend": 753,
+    ".fbx": 603,
+    ".dae": 201,
+    ".gltf": 71,
+    ".usdz": 5
+  },
+  "web_ready_vehicle_glb_candidates_count": 834
+}
